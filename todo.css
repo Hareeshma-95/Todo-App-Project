@@ -1,0 +1,90 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+     background-image: url('bg2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+.my_form {
+    width: 40%;
+    background: #a11118ab;
+    padding: 30px;
+    border-radius: 10px;
+    height: 525px;
+    text-align: center;
+    margin: auto;
+}
+h1 {
+    color: #fff;
+    font-size: 50px;
+}
+
+#task {
+    padding: 10px;
+}
+
+#submit {
+    padding: 6px 20px;
+    cursor: pointer;
+    font-size: 20px;
+    background: blue;
+    color: yellow;
+    border: 1px solid yellow;
+}
+
+#tasks li {
+    margin: 10px 0;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    list-style: none;
+    color: white;
+    background: #103a2c;
+}
+.main_btn{
+    margin-top: 20px;
+}
+#update {
+    background: green;
+    color: #fff;
+    padding: 10px;
+    font-size: 20px;
+}
+#delete {
+    background: red;
+    color: #fff;
+    padding: 10px;
+    font-size: 20px;
+}
+h3 {
+    color: yellow;
+    font-size: 30px;
+}
+
+/* walking santa */
+.santa {
+    position: fixed;
+    bottom: 20px;
+    right: -200px;
+    width: 500px;
+    height: auto;
+    z-index: 1000;
+    animation: santaWalk 12s linear infinite;
+}
+
+@keyframes santaWalk {
+
+    0% {
+        right: -200px;
+    }
+
+    100% {
+        right: 100%;
+    }
+
+}
