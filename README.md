@@ -36,7 +36,7 @@ The project demonstrates JavaScript fundamentals, DOM manipulation, event handli
 ## 🚀 Live Demo
 
 <p>
-  <a href="YOUR-LIVE-DEMO-LINK">
+  <a href="https://ephemeral-dasik-56a9cd.netlify.app">
     <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=github" alt="Live Demo">
   </a>
 </p>
